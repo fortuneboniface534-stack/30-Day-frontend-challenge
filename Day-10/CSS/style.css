@@ -1,0 +1,61 @@
+body {
+    background-color: #f4f7fb;
+    font-family: google sans;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #0b2a6b;
+    font-size: 32px;
+}
+
+h2 {
+    color: #0b2a6b;
+}
+
+h3 {
+    color: #145da0;
+}
+
+p {
+    font-size: 16px;
+}
+
+a {
+    color: #145da0;
+}
+
+h1, h2, h3 {
+    font-family: google sans;
+}
+
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid #dce3ed;
+}
+
+
+#main-title {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.proflie-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+}
