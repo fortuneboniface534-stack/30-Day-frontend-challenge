@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-image: 
+    url(Image/backimage.jpg) ;
+     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card{
+    width: 320px;
+    margin: 40px auto;
+    padding: 24px;
+    border: 1px solid #00eeff;
+    border-radius: 12px;
+    background-color: #071b33;
+    box-shadow: 0 8px 25px rgba(0, 200, 255, 0.25);
+    transition: 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(0, 200, 255, 0.25);
+}
+.card img{
+    display: block;
+    max-width: 100px;
+    border-radius: 50%;
+    border: 1px solid #00eeff;
+}
+.profile-name{
+    font-family:  bold sans-serif;
+    font-size: 29px;
+    font-weight: bold;
+    color: #00eeff;
+}
+.profile-info{
+    font-family: Georgia, sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    color: #d5e2ef;
+}
