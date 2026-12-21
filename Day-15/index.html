@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CSS Flexbox Experiment">
+    <meta name="author" content="Fortunate Boniface">
+
+    <title>Day 15 - CSS Flexbox | Fortunate Boniface</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <img src="logo/favicon.svg" width="40px">
+             Fortunate Boniface
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#practice">Practice</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- 2. HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <h1>Learning CSS Flexbox</h1>
+
+                <p>
+                    Understanding layouts, alignment,
+                    spacing and responsive design.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- 3. FLEXBOX PRACTICE -->
+        <section class="practice-section" id="practice">
+
+            <h2>Flexbox Practice Experiments</h2>
+
+            <p>
+                These experiments demonstrate how
+                justify-content, align-items, gap
+                and flex-direction affect elements.
+            </p>
+
+            <!-- JUSTIFY CONTENT: FLEX START -->
+            <h3>Experiment 1: Justify Content - Flex Start</h3>
+
+            <div class="practice-container justify-start">
+                <div class="box box-one">Box 1</div>
+                <div class="box box-two">Box 2</div>
+                <div class="box box-three">Box 3</div>
+                <div class="box box-four">Box 4</div>
+            </div>
+
+            <!-- JUSTIFY CONTENT: CENTER -->
+            <h3>Experiment 2: Justify Content - Center</h3>
+
+            <div class="practice-container justify-center">
+                <div class="box box-one">Box 1</div>
+                <div class="box box-two">Box 2</div>
+                <div class="box box-three">Box 3</div>
+                <div class="box box-four">Box 4</div>
+            </div>
+
+            <!-- JUSTIFY CONTENT: SPACE BETWEEN -->
+            <h3>Experiment 3: Justify Content - Space Between</h3>
+
+            <div class="practice-container justify-between">
+                <div class="box box-one">Box 1</div>
+                <div class="box box-two">Box 2</div>
+                <div class="box box-three">Box 3</div>
+                <div class="box box-four">Box 4</div>
+            </div>
+
+            <!-- ALIGN ITEMS: STRETCH -->
+            <h3>Experiment 4: Align Items - Stretch</h3>
+
+            <div class="practice-container align-stretch">
+                <div class="box box-one">Box 1</div>
+                <div class="box box-two">Box 2</div>
+                <div class="box box-three">Box 3</div>
+                <div class="box box-four">Box 4</div>
+            </div>
+
+            <!-- ALIGN ITEMS: CENTER -->
+            <h3>Experiment 5: Align Items - Center</h3>
+
+            <div class="practice-container align-center">
+                <div class="box box-one">Box 1</div>
+                <div class="box box-two">Box 2</div>
+                <div class="box box-three">Box 3</div>
+                <div class="box box-four">Box 4</div>
+            </div>
+
+            <!-- FLEX DIRECTION: COLUMN -->
+            <h3>Experiment 6: Flex Direction - Column</h3>
+
+            <div class="practice-container direction-column">
+                <div class="box box-one">Box 1</div>
+                <div class="box box-two">Box 2</div>
+                <div class="box box-three">Box 3</div>
+                <div class="box box-four">Box 4</div>
+            </div>
+
+        </section>
+
+        <!-- 4. SERVICES SECTION -->
+        <section class="services-section" id="services">
+
+            <h2>My Services</h2>
+
+            <p>
+                Some areas of technology and professional
+                skills I am developing.
+            </p>
+
+            <div class="services">
+
+                <article class="service-card">
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Building websites using HTML,
+                        CSS and modern web technologies.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Graphic Design</h3>
+
+                    <p>
+                        Creating visual designs,
+                        promotional materials and graphics.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Technology Tutoring</h3>
+
+                    <p>
+                        Sharing knowledge and helping
+                        beginners understand technology.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Fortunate Boniface.
+            Day 15 of 30 Days Learning Challenge.
+        </p>
+
+    </footer>
+
+</body>
+</html>
