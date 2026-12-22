@@ -1,0 +1,308 @@
+
+/* =========================================
+   DAY 12: COLORS, FONTS, TEXT AND BACKGROUNDS
+   ========================================= */
+
+/* 1. COLOR PALETTE */
+:root {
+    --main-blue: #1758B7;
+    --accent-teal: #14B8A6;
+    --dark-text: #1A1A1A;
+    --light-background: #F4F7FB;
+    --white: #FFFFFF;
+}
+
+/* 2. BODY AND BODY FONT */
+body {
+    font-family: "inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--dark-text);
+    background-color: #F4F7FB;
+    margin: 0;
+}
+
+/* 3. HEADINGS AND HEADING FONT */
+h1, h2, h3 {
+    font-family: "DM sans", sans-serif;
+    color: var(--main-blue);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.6rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+/* 4. PARAGRAPHS */
+p {
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* 5. LINKS */
+a {
+    color: #1758B7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    font-size: 2rex;
+    text-decoration: underline;
+}
+
+/* 6. NAVIGATION */
+nav {
+    background-color: rgb(23, 88, 183);
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+/* 7. HERO SECTION */
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(10, 35, 75, 0.65),
+            rgba(10, 35, 75, 0.65)
+        ),
+        url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1,
+.hero h2,
+.hero p {
+    color: white;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+/* 8. GENERAL SECTIONS */
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* 9. CARD DESIGN */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #DCE3ED;
+    border-radius: 10px;
+}
+
+/* 10. TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #1758B7;
+    color: white;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #DCE3ED;
+    text-align: left;
+}
+
+/* 11. FORMS */
+input, textarea, select {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1rem;
+    padding: 10px;
+}
+
+/* 12. BUTTONS */
+button {
+    background-color: hsl(215, 78%, 40%);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+/* 13. FOOTER */
+footer {
+    background-color: #1A1A1A;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #14B8A6;
+}
+
+/* 14. RESPONSIVE IMAGE */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 15. SPECIFIC TEXT STYLING */
+#main-title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.highlight {
+    color: #14B8A6;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.proflie-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #1758B7;
+}
+/* 6. DAY 14: STICKY NAVIGATION */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    background-color: #0b2a6b;
+    padding: 12px 20px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: var(--accent-teal);
+    text-decoration: none;
+}
+
+
+/* 17. DAY 14: FIXED BACK-TO-TOP BUTTON */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2000;
+
+    background-color: var(--main-blue);
+    color: var(--white);
+    padding: 12px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-to-top:hover {
+    background-color: var(--accent-teal);
+    color: var(--white);
+    text-decoration: none;
+}
+
+
+/* 18. RESPONSIVE NAVIGATION */
+@media (max-width: 600px) {
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 0.9rem;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}
+
+@media (max-width: 700px) {
+
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .gallery .featured {
+        grid-column: span 1;
+    }
+
+}
