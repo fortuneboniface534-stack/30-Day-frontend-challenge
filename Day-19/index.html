@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fortune's Restaurant | Fine Dining &amp; Warm Hospitality</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+  <!-- Two Google Fonts: Playfair Display (headings) & Plus Jakarta Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet (no inline styles) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Header & Flexbox Navbar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        <!-- Custom SVG Emblem Logo -->
+        <svg
+          class="brand-logo"
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <circle class="logo-ring" cx="32" cy="32" r="29" />
+          <circle class="logo-ring-inner" cx="32" cy="32" r="24" />
+          <path
+            class="logo-fill"
+            d="M32 11 L33.3 13 L35.5 13.8 L33.3 14.6 L32 16.6 L30.7 14.6 L28.5 13.8 L30.7 13 Z"
+          />
+          <circle class="logo-fill" cx="32" cy="22" r="2.4" />
+          <path class="logo-stroke" d="M17 39 A15 15 0 0 1 47 39" />
+          <path class="logo-stroke" d="M14 40 H50" />
+          <path class="logo-line" d="M21 44 H43" />
+          <path
+            class="logo-fill"
+            d="M32 47 L34.5 49.5 L32 52 L29.5 49.5 Z"
+          />
+        </svg>
+
+        <span class="brand-text">
+          <span class="brand-name">Fortune's</span>
+          <span class="brand-sub">Restaurant</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link nav-link-cta">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-crest">
+          <svg
+            class="hero-logo"
+            viewBox="0 0 64 64"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle class="logo-ring" cx="32" cy="32" r="29" />
+            <circle class="logo-ring-inner" cx="32" cy="32" r="24" />
+            <path
+              class="logo-fill"
+              d="M32 11 L33.3 13 L35.5 13.8 L33.3 14.6 L32 16.6 L30.7 14.6 L28.5 13.8 L30.7 13 Z"
+            />
+            <circle class="logo-fill" cx="32" cy="22" r="2.4" />
+            <path class="logo-stroke" d="M17 39 A15 15 0 0 1 47 39" />
+            <path class="logo-stroke" d="M14 40 H50" />
+            <path class="logo-line" d="M21 44 H43" />
+            <path
+              class="logo-fill"
+              d="M32 47 L34.5 49.5 L32 52 L29.5 49.5 Z"
+            />
+          </svg>
+        </div>
+
+        <p class="hero-eyebrow">Fresh Flavors &bull; Warm Hospitality</p>
+        <h1 class="hero-title">Welcome to Fortune's Restaurant</h1>
+        <p class="hero-text">
+          Crafted dishes, bold spices, and unforgettable dining moments served
+          fresh from our kitchen to your table every single day.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+          <a href="#contact" class="btn btn-outline">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section (Row of 3 Cards Built with Flexbox) -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Signature Dishes</p>
+          <h2 class="section-title">House Favorites</h2>
+          <p class="section-subtitle">
+            Three signature plates loved by our guests, prepared daily with
+            hand-picked ingredients.
+          </p>
+        </div>
+
+        <div class="menu-cards">
+          <article class="menu-card">
+            <div class="card-media">
+              <img
+                src="images/menu-1.jpg"
+                alt="Smoky Jollof rice served with grilled chicken and sweet fried plantain"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Chef's Pick</span>
+              <h3 class="card-title">Smoky Jollof &amp; Grill</h3>
+              <p class="card-text">
+                Party-style firewood Jollof rice paired with spiced
+                flame-grilled chicken, golden dodo, and fresh coleslaw.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">&#8358;12,500</span>
+                <a href="#contact" class="card-link">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="card-media">
+              <img
+                src="images/menu-2.jpg"
+                alt="Char-grilled suya steak platter with sliced onions and peppers"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">From the Flame</span>
+              <h3 class="card-title">Spiced Suya Platter</h3>
+              <p class="card-text">
+                Tender beef strips marinated in roasted peanut spice, char-grilled
+                to perfection with sweet onions and pepper dip.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">&#8358;15,000</span>
+                <a href="#contact" class="card-link">Order Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="card-media">
+              <img
+                src="images/menu-3.jpg"
+                alt="Whole herb-roasted tilapia fish garnished with lemon and greens"
+                class="card-img"
+              />
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Coastal Classic</span>
+              <h3 class="card-title">Grilled Tilapia Special</h3>
+              <p class="card-text">
+                Whole fresh tilapia seasoned with aromatic herbs, ginger, and
+                lime, served with crispy yam fries and spicy sauce.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">&#8358;18,000</span>
+                <a href="#contact" class="card-link">Order Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section (Built with CSS Grid) -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Inside Our Kitchen</p>
+          <h2 class="section-title">Dining Gallery</h2>
+          <p class="section-subtitle">
+            A glimpse of our freshly plated meals, handcrafted drinks, and cozy
+            dining space.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="images/gallery-1.jpg"
+              alt="Warmly lit dining room inside Fortune's Restaurant"
+              class="gallery-img"
+            />
+            <figcaption class="gallery-caption">Main Dining Hall</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/gallery-2.jpg"
+              alt="Steaming bowl of rich aromatic pepper soup"
+              class="gallery-img"
+            />
+            <figcaption class="gallery-caption">Aromatic Pepper Soup</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/gallery-3.jpg"
+              alt="Golden fried plantain cubes and grilled skewers"
+              class="gallery-img"
+            />
+            <figcaption class="gallery-caption">Small Chops &amp; Dodo</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/gallery-4.jpg"
+              alt="Chilled hibiscus mocktail garnished with citrus and mint"
+              class="gallery-img"
+            />
+            <figcaption class="gallery-caption">Signature Zobo Mocktail</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/gallery-5.jpg"
+              alt="Chef plating a freshly cooked gourmet entree"
+              class="gallery-img"
+            />
+            <figcaption class="gallery-caption">Open Kitchen Craft</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="images/gallery-6.jpg"
+              alt="Warm puff-puff dessert dusted with sugar and chocolate drizzle"
+              class="gallery-img"
+            />
+            <figcaption class="gallery-caption">Sweet House Desserts</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Reservation Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Visit or Message Us</p>
+          <h2 class="section-title">Book a Table</h2>
+          <p class="section-subtitle">
+            Planning a dinner, birthday, or private event? Send us a message and
+            our team will confirm right away.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h3 class="info-title">Opening Hours &amp; Location</h3>
+            <p class="info-text">
+              Walk-ins are always welcome, and table reservations are held for
+              up to 20 minutes.
+            </p>
+
+            <ul class="info-list">
+              <li class="info-item">
+                <span class="info-label">Address</span>
+                <span>24 Palm Grove Avenue, Victoria Island, Lagos</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Hours</span>
+                <span>Mon &ndash; Sun: 11:00 AM &ndash; 10:30 PM</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Phone</span>
+                <span>+234 814 310 2326</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Email</span>
+                <span>fortunesrestaurant@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="e.g. Chinedu Okafor"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="+234 800 000 0000"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Reservation Details or Message</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-textarea"
+                rows="4"
+                placeholder="Tell us your preferred date, time, and number of guests..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <svg
+          class="footer-logo"
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <circle class="logo-ring" cx="32" cy="32" r="29" />
+          <circle class="logo-ring-inner" cx="32" cy="32" r="24" />
+          <path
+            class="logo-fill"
+            d="M32 11 L33.3 13 L35.5 13.8 L33.3 14.6 L32 16.6 L30.7 14.6 L28.5 13.8 L30.7 13 Z"
+          />
+          <circle class="logo-fill" cx="32" cy="22" r="2.4" />
+          <path class="logo-stroke" d="M17 39 A15 15 0 0 1 47 39" />
+          <path class="logo-stroke" d="M14 40 H50" />
+          <path class="logo-line" d="M21 44 H43" />
+          <path
+            class="logo-fill"
+            d="M32 47 L34.5 49.5 L32 52 L29.5 49.5 Z"
+          />
+        </svg>
+        <div>
+          <p class="footer-title">Fortune's Restaurant</p>
+          <p class="footer-tagline">Good food brings good fortune.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#menu" class="footer-link">Menu</a>
+        <a href="#gallery" class="footer-link">Gallery</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; 2026 Fortune's Restaurant. All rights reserved.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
