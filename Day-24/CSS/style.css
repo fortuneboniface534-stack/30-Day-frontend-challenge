@@ -1,0 +1,49 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    padding: 30px;
+    transition: background-color 0.4s ease;
+}
+
+/* Heading styling */
+h1 {
+    color: #1758b7;
+}
+
+/* Highlight class */
+.highlight {
+    color: teal;
+    background-color: #d9f5ee;
+    padding: 10px;
+    border-left: 5px solid teal;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 18px;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    background-color: #1758b7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Mood changer class */
+.happy-mood {
+    background-color: #fff4cc;
+}
+
+/* Image styling */
+img {
+    display: block;
+    margin-top: 15px;
+    border-radius: 8px;
+    max-width: 100%;
+}
