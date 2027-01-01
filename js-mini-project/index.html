@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>QuizMaster | Test Your Knowledge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Quiz<span>Master</span></h2>
+        <p>Learn. Play. Improve.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Screen -->
+        <section id="welcomeScreen" class="screen">
+
+            <div class="icon">🧠</div>
+
+            <h1>Challenge Your Knowledge</h1>
+
+            <p>
+                Test your knowledge of HTML, CSS and JavaScript
+                with this short interactive quiz.
+            </p>
+
+            <p class="quiz-info">5 Questions | Beginner Level</p>
+
+            <button id="startButton">Start Quiz</button>
+
+        </section>
+
+
+        <!-- Quiz Screen -->
+        <section id="quizScreen" class="screen hidden">
+
+            <div class="quiz-top">
+                <p id="questionNumber">Question 1 of 5</p>
+                <p id="scoreDisplay">Score: 0</p>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+
+            <h2 id="question">Question goes here</h2>
+
+            <div id="answerOptions"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextButton" class="hidden">
+                Next Question
+            </button>
+
+        </section>
+
+
+        <!-- Result Screen -->
+        <section id="resultScreen" class="screen hidden">
+
+            <div class="icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p>Your final score is:</p>
+
+            <h2 id="finalScore">0/5</h2>
+
+            <p id="resultMessage"></p>
+
+            <button id="restartButton">Try Again</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>QuizMaster &copy; 2027 | Built for learning</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
